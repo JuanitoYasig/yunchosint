@@ -1,0 +1,16 @@
+use_default_settings: true
+
+server:
+  # Localhost-only development key (docker-compose binds 127.0.0.1:8080).
+  # Replace this value with a random secret before exposing SearXNG on any network.
+  secret_key: "change-me-yunchosint-local-searxng-key"
+  limiter: false
+  image_proxy: true
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: "es"
+  formats:
+    - html
+    - json
